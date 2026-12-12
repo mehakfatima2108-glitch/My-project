@@ -1,0 +1,14 @@
+{
+  "name": "Godot C++ Cloud",
+   "image": "ubuntu:22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  
+  "portsAttributes": {
+    "6080": {
+      "label": "Godot Desktop",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
